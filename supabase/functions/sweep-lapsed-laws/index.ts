@@ -1,0 +1,2 @@
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2'
+Deno.serve(async () => { const db=createClient(Deno.env.get('SUPABASE_URL')!,Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!); const {data,error}=await db.from('council_laws').update({status:'lapsed'}).eq('status','proposed').lt('cosign_deadline',new Date().toISOString()).select('id'); return new Response(JSON.stringify(error?{error:error.message}:{ok:true,lapsed:data?.length??0}),{status:error?400:200}) })

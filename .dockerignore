@@ -1,0 +1,16 @@
+﻿.env
+.env.*
+!.env.example
+
+node_modules
+dist
+.claude
+.vercel
+.netlify
+*.tsbuildinfo
+*.log
+
+HALALDOR_v2_*.md
+HALALDOR_v2_*.pdf
+VERIFICATION_REPORT.md
+PHASE_STATUS.md

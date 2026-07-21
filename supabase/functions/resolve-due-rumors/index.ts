@@ -1,0 +1,1 @@
+Deno.serve(async () => { const base=Deno.env.get('SUPABASE_URL')!; const key=Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!; const r=await fetch(base+'/functions/v1/resolve-rumors',{method:'POST',headers:{Authorization:'Bearer '+key}}); return new Response(await r.text(),{status:r.status,headers:{'Content-Type':'application/json'}}) })

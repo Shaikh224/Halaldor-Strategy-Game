@@ -1,0 +1,2 @@
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2'
+Deno.serve(async request => { const db=createClient(Deno.env.get('SUPABASE_URL')!,Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!); const body=await request.json().catch(()=>({})); const {data,error}=await db.rpc('close_weekly_governance',{p_week:Number(body.week??1)}); return new Response(JSON.stringify(error?{error:error.message}:data),{status:error?400:200}) })

@@ -1,0 +1,32 @@
+project_id = "halaldor-v2"
+
+[functions.game-action]
+verify_jwt = false
+[functions.onboard-player]
+verify_jwt = false
+[functions.start-season]
+verify_jwt = false
+[functions.admin-action]
+verify_jwt = false
+[functions.process-daily]
+verify_jwt = false
+[functions.process-weekly]
+verify_jwt = false
+[functions.resolve-rumors]
+verify_jwt = false
+[functions.resolve-investigations]
+verify_jwt = false
+[functions.resolve-predictions]
+verify_jwt = false
+[functions.process-complaints]
+verify_jwt = false
+[functions.calculate-index]
+verify_jwt = false
+[functions.generate-halaldor-times]
+verify_jwt = false
+
+[functions.finalize-halaldor-times]
+verify_jwt = false
+
+[functions.resolve-votes]
+verify_jwt = false
