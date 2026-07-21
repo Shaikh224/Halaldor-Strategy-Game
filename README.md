@@ -142,6 +142,3 @@ Only `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` should ever reach the depl
 
 ---
 
-## License
-
-*Add your license here.*
