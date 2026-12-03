@@ -4,7 +4,10 @@
 
 A season runs for **8 weeks**, with a live **6:00 PM – 11:59 PM IST** Active Window every day. Outside that window the app is read-only.
 
-> This README covers the app itself. For the complete rules, mechanics, and every number in the game, see the [HALALDOR Player Briefing](./HALALDOR_Player_Guide.pdf).
+<img width="2798" height="1480" alt="image" src="https://github.com/user-attachments/assets/a843fc80-f987-4c03-9c57-654fcf461db5" />
+<img width="2818" height="1498" alt="image" src="https://github.com/user-attachments/assets/a35c29c0-b093-4479-b688-302d548babc4" />
+<img width="2848" height="1466" alt="image" src="https://github.com/user-attachments/assets/c7e6f7b9-4555-4fc0-b0b2-45c6ea16a700" />
+
 
 ---
 
@@ -135,10 +138,7 @@ Only `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` should ever reach the depl
 
 ---
 
-## Documentation
 
-- 📘 [Player Briefing](./HALALDOR_Player_Guide.pdf) — full rules, every mechanic, every number
-- 🚀 [DEPLOYMENT.md](./DEPLOYMENT.md) — hosting and Supabase deployment steps
 
----
+
 
